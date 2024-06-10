@@ -1,4 +1,3 @@
-# Setting
 - Dunkles Mittelalter / Fantasy
 - Götter die über die Erde wachten
 - Vor **X** Jahren kam ein mächtiges Wesen auf die Erde und hat die Götter herausgefordert und gewonnen. Seitdem Götter weg.
